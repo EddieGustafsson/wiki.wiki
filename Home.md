@@ -2,8 +2,8 @@ Welcome to the Wiki wiki!
 
 Kontot har nu skapats för kund #2
 
-**API:** McDubRVdlwAzu3z4
+**API:** nx06YHDvPELOArYg
 
-**Användarnamn:** y6tMUirT (id:35)
+Användarnamn: ChH0IjAK
 
-**Lösenord:** RdRGIitemb
+Lösenord: ra02tzvwCv
